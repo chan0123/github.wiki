@@ -22,4 +22,6 @@ common use: if accidentally add a file to the staging area, now want to reset th
 Checkout the file from latest commit, it will overwrite and discard all the local changes.  
 common use:  make some change of a file, but want to discard the changes now 
 
-
+ORIG_HEAD contain the previous HEAD when running some dangerous operation  
+git reset [commit] <-- this will set the ORIG_HEAD to be the HEAD before this operation  
+git reset ORIG_HEAD will go back to original state  
