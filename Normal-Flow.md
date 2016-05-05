@@ -10,7 +10,17 @@ git reset HEAD [filename]
 **Discard the change of a file, get original file from HEAD**  
 git checkout -- [filename]
 
+**tips for checking the status**
+git log -5 (show the last 5 commits)
+git log --oneline
+git log --since="2016-04-20"
+git log --since=2.weeks -
+git log --graph --oneline --decorate -all -10
 
+git diff [filename]
+git diff master..new_branch
+git diff [commit] filename 
+git diff [commit_a]..[commit_b] filename
 
 **Undo a commit, only revert the most recent commit**  
 git revert HEAD (this will create a new commit, to remove the last commit)
