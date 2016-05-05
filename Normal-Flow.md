@@ -11,11 +11,11 @@ git reset HEAD [filename]
 git checkout -- [filename]
 
 **tips for checking the status**
-git log -5 (show the last 5 commits)
-git log --oneline
-git log --since="2016-04-20"
-git log --since=2.weeks -
-git log --graph --oneline --decorate -all -10
+git log -5 (show the last 5 commits)  
+git log --oneline  
+git log --since="2016-04-20"  
+git log --since=2.weeks  
+git log --graph --oneline --decorate -all -10  
 
 git diff [filename]
 git diff master..new_branch
