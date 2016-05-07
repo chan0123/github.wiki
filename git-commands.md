@@ -59,3 +59,7 @@ git branch -m new_branch new_name_branch (rename a branch)
 git branch -d branch_to_delete (will warn if the branch is not merged yet)  
 git branch -D branch_to_detete (without warning, force delete)  
 
+git checkout master
+git merge new_feature (merge the new feature branch into master)
+
+
